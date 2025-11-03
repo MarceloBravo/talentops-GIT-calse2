@@ -1,3 +1,3 @@
 function saludar(nombre){
-    alert(`Hola ${nombre}, ¿cómo estás?`);
+    console.log(`Hola que tal ${nombre}, ¿cómo estás?`);
 }
